@@ -8,7 +8,7 @@ A modular, pipelined 32-bit single-precision **IEEE-754 Floating-Point Adder/Sub
 
 The top-level sequential wrapper (`fp_adder_top`) registers the inputs and outputs around the combinational datapath (`fp_adder`), achieving a **2-clock-cycle hardware latency**.
 
-### Datapath & RTL Hierarchy (`rtl/`)
+### Datapath & RTL Hierarchy (`rtl`)
 * **`round_pkg.sv`**: Defines the `round_t` enumerated type supporting all 5 IEEE-754 rounding modes (`IEEE_near`, `IEEE_zero`, `IEEE_ninf`, `IEEE_pinf`, `near_maxMag`).
 * **`fp_adder.sv`**: Top-level combinational datapath integrating sign/magnitude comparison, exponent calculation, mantissa alignment/arithmetic, normalization, rounding, post-round normalization, and exception handling.
 * **`exponent_calc.sv`**: Determines the larger exponent (`max_exp`), absolute exponent difference (`exp_diff`), and operand magnitude ordering (`sign_exp_diff`).
@@ -19,7 +19,7 @@ The top-level sequential wrapper (`fp_adder_top`) registers the inputs and outpu
 
 ---
 
-## Verification & Results (`verif/`)
+## Verification & Results (`verif`)
 
 ### 1. Self-Checking Testbench vs. Berkeley HardFloat
 * Verified across **50,500 total test vectors** (500 exhaustive $10 \times 10$ corner-case combinations + 50,000 constrained-random vectors) spanning all **5 rounding modes**, achieving **100% pass rate (0 mismatches)**.
@@ -41,4 +41,4 @@ Bound externally to the DUT without modifying synthesizable RTL:
 ## Tools & Documentation
 * **Language & Verification**: SystemVerilog (IEEE 1800), SystemVerilog Assertions (SVA)
 * **Simulator & Reference**: Siemens Questa (Intel FPGA Edition), Berkeley HardFloat
-* **Full Technical Report**: Available in Greek (including simulation waveforms and coverage logs) at [`docs/report_gr.pdf`](docs/report_gr.pdf).
+* **Full Technical Report**: Available in Greek (including simulation waveforms and coverage logs) at `docs`.
