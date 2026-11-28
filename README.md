@@ -41,4 +41,4 @@ Bound externally to the DUT without modifying synthesizable RTL:
 ## Tools & Documentation
 * **Language & Verification**: SystemVerilog (IEEE 1800), SystemVerilog Assertions (SVA)
 * **Simulator & Reference**: Siemens Questa (Intel FPGA Edition), Berkeley HardFloat
-* **Full Technical Report**: Available in Greek (including simulation waveforms and coverage logs) at `docs`.
+* **Full Technical Report**: Available in Greek (including simulation waveforms and coverage logs) at `docs` (`hw_2_report.pdf`).
