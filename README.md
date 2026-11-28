@@ -21,7 +21,7 @@ The top-level sequential wrapper (`fp_adder_top`) registers the inputs and outpu
 
 ## Verification & Results (`verif`)
 
-### 1. Self-Checking Testbench vs. Berkeley HardFloat
+### 1. Self-Checking Testbench vs Berkeley HardFloat
 * Verified across **50,500 total test vectors** (500 exhaustive $10 \times 10$ corner-case combinations + 50,000 constrained-random vectors) spanning all **5 rounding modes**, achieving **100% pass rate (0 mismatches)**.
 * **Reference Model Fix**: Identified and resolved a bug in the provided reference testbench where `NaN` detection checked only `exponent == 8'hFF` (misclassifying `±Inf` as `NaN`); added the non-zero mantissa condition (`&& |a[22:0]`) and aligned Quiet NaN payloads (`32'h7fc00000`).
 
